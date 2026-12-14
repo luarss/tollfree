@@ -124,8 +124,7 @@
         "SEALION_API_KEY"
       ],
       "models": [
-        "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
-        "aisingapore/Llama-SEA-LION-v3.5-70B-R"
+        "aisingapore/Qwen-SEA-LION-v4.5-27B-IT"
       ]
     },
     {
