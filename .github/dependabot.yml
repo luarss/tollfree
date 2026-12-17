@@ -11,8 +11,8 @@ updates:
     commit-message:
       prefix: chore(deps)
     groups:
-      python-minor-and-patch:
-        update-types: [minor, patch]
+      python:
+        patterns: ["*"]
 
   - package-ecosystem: npm
     directory: /js
@@ -24,8 +24,13 @@ updates:
     commit-message:
       prefix: chore(deps)
     groups:
-      js-minor-and-patch:
-        update-types: [minor, patch]
+      js:
+        patterns: ["*"]
+    ignore:
+      - dependency-name: openai
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
