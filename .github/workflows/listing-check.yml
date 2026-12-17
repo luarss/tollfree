@@ -1,0 +1,52 @@
+name: listing-check
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: listing-check
+  cancel-in-progress: false
+
+env:
+  TRACKING_ISSUE: "4"
+
+jobs:
+  check:
+    name: check community listings
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Read the last commits checked
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$TRACKING_ISSUE/comments" \
+            --jq '.[] | select(.user.login == "github-actions[bot]") | .body | split("\n")[0]' \
+            > "$RUNNER_TEMP/listing-state.txt"
+
+      - name: Compare both listings with the last check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/check_listings.py \
+            --state "$RUNNER_TEMP/listing-state.txt" \
+            --report "$RUNNER_TEMP/listing-report.md"
+          cat "$RUNNER_TEMP/listing-report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Comment on the tracking issue when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/listing-report.md" ]; then
+            echo "No listing changes."
+            exit 0
+          fi
+          gh issue comment "$TRACKING_ISSUE" --body-file "$RUNNER_TEMP/listing-report.md"
