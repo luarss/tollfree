@@ -35,16 +35,16 @@
     "prebuild": "npm run sync-registry",
     "build": "tsc",
     "pretest": "npm run sync-registry",
-    "test":"rm -rf build-test && tsc -p tsconfig.test.json && node --test build-test/test/*.test.js",
+    "test": "rm -rf build-test && tsc -p tsconfig.test.json && node --test build-test/test/*.test.js",
     "prepare": "npm run build",
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "dotenv": "^16.4.5",
-    "openai": "^6.39.1"
+    "dotenv": "^18.0.10",
+    "openai": "^6.49.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
-    "typescript": "^5.5.0"
+    "typescript": "^7.0.2"
   }
 }
