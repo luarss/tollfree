@@ -168,6 +168,19 @@
       ]
     },
     {
+      "name": "bazaarlink",
+      "base_url": "https://api.bazaarlink.ai/v1",
+      "key_env": "BAZAARLINK_API_KEY",
+      "models": [
+        "qwen/qwen3.7-flash:free",
+        "deepseek/deepseek-v4-flash-0731free:free",
+        "nvidia/nemotron-3.5-lightning-free:free"
+      ],
+      "vision_models": [
+        "qwen/qwen3.7-flash:free"
+      ]
+    },
+    {
       "name": "cloudflare",
       "base_url": "https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1",
       "base_url_env": "CLOUDFLARE_AI_BASE_URL",

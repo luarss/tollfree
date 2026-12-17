@@ -45,6 +45,7 @@ Tried in this order:
 | Kado | `KADO_API_KEY` | https://kado.so |
 | Inferbase | `INFERBASE_API_KEY` | https://inferbase.ai |
 | Hanzo | `HANZO_API_KEY` | https://platform.hanzo.ai/api-keys |
+| BazaarLink | `BAZAARLINK_API_KEY` | https://bazaarlink.ai/free |
 
 Opt-in (only used when named in `build_chain` / `buildChain`):
 
