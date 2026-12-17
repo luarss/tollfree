@@ -40,6 +40,7 @@ jobs:
           KADO_API_KEY: ${{ secrets.KADO_API_KEY }}
           INFERBASE_API_KEY: ${{ secrets.INFERBASE_API_KEY }}
           HANZO_API_KEY: ${{ secrets.HANZO_API_KEY }}
+          BAZAARLINK_API_KEY: ${{ secrets.BAZAARLINK_API_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_BASE_URL: ${{ secrets.CLOUDFLARE_AI_BASE_URL }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
