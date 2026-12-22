@@ -68,4 +68,4 @@ Opt-in (only used when named in `build_chain` / `buildChain`):
 
 A weekly `model-check` workflow compares each configured model with its provider's `/models` list (for providers whose key is a repo secret, and keyless ones) and opens a draft PR removing any that disappeared. Run it locally with `python3 scripts/check_models.py`.
 
-A weekly `listing-check` workflow compares the two community listings tracked in [#4](https://github.com/luarss/tollfree/issues/4) with the last commits it checked and comments there with new free providers, ended free tiers, and model, limit or sign-up changes. It posts nothing when nothing changed, and never edits `providers.json`. Preview it with `python3 scripts/check_listings.py`.
+A weekly `listing-check` workflow compares the two community listings tracked in [#29](https://github.com/luarss/tollfree/issues/29) with the last commits it checked and comments there with new free providers, ended free tiers, and model, limit or sign-up changes. It posts nothing when nothing changed, and never edits `providers.json`. Preview it with `python3 scripts/check_listings.py`.

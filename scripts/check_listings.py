@@ -15,12 +15,12 @@ LISTINGS = {
     "nejib1": {
         "repo": "nejib1/Free-LLM",
         "path": "data/providers.json",
-        "baseline": "98fa62e00a03412209e5f3fadca0624b5e73a9cb",
+        "baseline": "90af564fcae33bf395ce4295779c9d05b9012680",
     },
     "mnfst": {
         "repo": "mnfst/awesome-free-llm-apis",
         "path": "data.json",
-        "baseline": "0da899d76adce563797cbaf8251e97ce6ea87c74",
+        "baseline": "937b657516cad778ec5be922614a226aea1d5c16",
     },
 }
 HOST_ALIASES = {
