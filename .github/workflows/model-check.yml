@@ -41,6 +41,8 @@ jobs:
           INFERBASE_API_KEY: ${{ secrets.INFERBASE_API_KEY }}
           HANZO_API_KEY: ${{ secrets.HANZO_API_KEY }}
           BAZAARLINK_API_KEY: ${{ secrets.BAZAARLINK_API_KEY }}
+          CLOD_API_KEY: ${{ secrets.CLOD_API_KEY }}
+          PLUGSKY_API_KEY: ${{ secrets.PLUGSKY_API_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_AI_BASE_URL: ${{ secrets.CLOUDFLARE_AI_BASE_URL }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
@@ -52,6 +54,7 @@ jobs:
           OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
           KILOCODE_API_KEY: ${{ secrets.KILOCODE_API_KEY }}
           COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          ROUTEWAY_API_KEY: ${{ secrets.ROUTEWAY_API_KEY }}
           AI_HORDE_API_KEY: ${{ secrets.AI_HORDE_API_KEY }}
         run: |
           python3 scripts/check_models.py --fix --report "$RUNNER_TEMP/model-report.md"

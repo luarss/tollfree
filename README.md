@@ -46,6 +46,8 @@ Tried in this order:
 | Inferbase | `INFERBASE_API_KEY` | https://inferbase.ai |
 | Hanzo | `HANZO_API_KEY` | https://platform.hanzo.ai/api-keys |
 | BazaarLink | `BAZAARLINK_API_KEY` | https://bazaarlink.ai/free |
+| CLōD | `CLOD_API_KEY` | https://app.clod.io |
+| Plugsky | `PLUGSKY_API_KEY` | https://plugsky.com |
 | Kilo | none needed (`KILOCODE_API_KEY` optional) | https://kilo.ai |
 
 Opt-in (only used when named in `build_chain` / `buildChain`):
@@ -58,6 +60,7 @@ Opt-in (only used when named in `build_chain` / `buildChain`):
 | AI Horde | none needed (`AI_HORDE_API_KEY` optional) | https://aihorde.net/register | volunteer-run queue: anonymous requests have the lowest priority, and the model list changes with the workers online |
 | Runcrate | `RUNCRATE_API_KEY` | https://runcrate.ai | free requests were paused in December 2026 |
 | Cohere | `COHERE_API_KEY` | https://dashboard.cohere.com/api-keys | trial key: 1,000 calls/month, non-commercial |
+| Routeway | `ROUTEWAY_API_KEY` | https://routeway.ai/dashboard | free models are community fine-tunes that can be removed without notice; frequent 502s |
 | Cerebras | `CEREBRAS_API_KEY` | https://cloud.cerebras.ai | paid |
 | Mistral | `MISTRAL_API_KEY` | https://console.mistral.ai/api-keys | paid |
 | DeepSeek | `DEEPSEEK_API_KEY` | https://platform.deepseek.com/api_keys | paid |
