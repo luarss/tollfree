@@ -180,6 +180,32 @@
       ]
     },
     {
+      "name": "clod",
+      "base_url": "https://api.clod.io/v1",
+      "key_env": "CLOD_API_KEY",
+      "models": [
+        "clod/gemma-4-31b-it",
+        "clod/qwen3p5-9b",
+        "clod/trinity-mini"
+      ],
+      "vision_models": [
+        "clod/gemma-4-31b-it",
+        "clod/qwen3p5-9b"
+      ]
+    },
+    {
+      "name": "plugsky",
+      "base_url": "https://api.plugsky.com/v1",
+      "key_env": "PLUGSKY_API_KEY",
+      "models": [
+        "plugsky-lite",
+        "plugsky-micro"
+      ],
+      "vision_models": [
+        "plugsky-lite"
+      ]
+    },
+    {
       "name": "kilocode",
       "base_url": "https://api.kilo.ai/api/gateway",
       "key_env": "KILOCODE_API_KEY",
@@ -328,6 +354,18 @@
       "vision_models": [
         "command-a-plus-05-2026",
         "command-a-vision-07-2025"
+      ],
+      "opt_in": true
+    },
+    {
+      "name": "routeway",
+      "base_url": "https://api.routeway.ai/v1",
+      "key_env": "ROUTEWAY_API_KEY",
+      "models": [
+        "gemma-4-26b-a4b-it-chimerax:free"
+      ],
+      "vision_models": [
+        "gemma-4-26b-a4b-it-chimerax:free"
       ],
       "opt_in": true
     }
