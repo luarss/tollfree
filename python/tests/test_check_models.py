@@ -1,3 +1,4 @@
+import http.client
 import importlib.util
 import json
 import urllib.error
@@ -135,6 +136,13 @@ def test_fetch_errors_are_reported_and_do_not_prune():
     results = check_models.check_registry(registry, {"ALPHA_KEY": "k"}, fetch=fetch)
     assert results["alpha"]["status"] == "error"
     assert check_models.prune_registry(registry, results) == {}
+
+
+def test_truncated_response_is_reported_as_error():
+    registry = make_registry()
+    fetch = fake_fetch({"https://alpha.test/v1": http.client.IncompleteRead(b"partial")})
+    results = check_models.check_registry(registry, {"ALPHA_KEY": "k"}, fetch=fetch)
+    assert results["alpha"]["status"] == "error"
 
 
 def test_model_id_prefix_is_normalized():

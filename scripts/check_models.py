@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import http.client
 import json
 import os
 import sys
@@ -93,7 +94,7 @@ def check_registry(registry, env, fetch=None):
             continue
         try:
             records = fetch(resolve_base_url(entry, env), api_key)
-        except (urllib.error.URLError, OSError, ValueError) as error:
+        except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError) as error:
             results[name] = {"status": "error", "reason": str(error)}
             continue
         results[name] = {"status": "checked", **compare_provider(entry, records)}
