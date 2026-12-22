@@ -79,12 +79,22 @@ def test_all_providers_fail_raises_with_diagnostics(router_sim):
             assert f"{p.name}/{m}" in detail
 
 
-def test_no_keys_at_all_raises(router_sim):
-    status, detail = router_sim({}, keys=[])
+def test_no_keys_at_all_falls_through_to_keyless_provider(router_sim):
+    status, provider, model, _ = router_sim({}, keys=[])
+    assert status == "ok"
+    assert provider == "kilocode"
+    assert model == DEFAULT_CHAIN[-1].models[0]
+
+
+def test_no_keys_and_keyless_provider_down_raises(router_sim):
+    status, detail = router_sim({"kilocode": 500}, keys=[])
     assert status == "fail"
-    # each provider skipped for a missing key
     for p in DEFAULT_CHAIN:
-        assert p.key_env in detail
+        if p.keyless:
+            for m in p.models:
+                assert f"{p.name}/{m}" in detail
+        else:
+            assert p.key_env in detail
 
 
 def test_priority_order_matches_registry(router_sim):

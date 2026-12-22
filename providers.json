@@ -181,6 +181,24 @@
       ]
     },
     {
+      "name": "kilocode",
+      "base_url": "https://api.kilo.ai/api/gateway",
+      "key_env": "KILOCODE_API_KEY",
+      "key_env_aliases": [
+        "KILO_API_KEY"
+      ],
+      "models": [
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3.5-super-vl:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      ],
+      "vision_models": [
+        "nvidia/nemotron-3.5-super-vl:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      ],
+      "keyless": true
+    },
+    {
       "name": "cloudflare",
       "base_url": "https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1",
       "base_url_env": "CLOUDFLARE_AI_BASE_URL",
@@ -266,25 +284,6 @@
       ],
       "opt_in": true,
       "paid": true
-    },
-    {
-      "name": "kilocode",
-      "base_url": "https://api.kilo.ai/api/gateway",
-      "key_env": "KILOCODE_API_KEY",
-      "key_env_aliases": [
-        "KILO_API_KEY"
-      ],
-      "models": [
-        "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "nvidia/nemotron-3.5-super-vl:free",
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
-      ],
-      "vision_models": [
-        "nvidia/nemotron-3.5-super-vl:free",
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
-      ],
-      "keyless": true,
-      "opt_in": true
     },
     {
       "name": "ovh",
