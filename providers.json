@@ -19,13 +19,15 @@
         "gemini-3.6-flash",
         "gemini-3.5-flash-lite",
         "gemini-3.8-flash",
-        "gemini-4-hydrogen"
+        "gemini-4-hydrogen",
+        "gemini-helium"
       ],
       "vision_models": [
         "gemini-3.6-flash",
         "gemini-3.5-flash-lite",
         "gemini-3.8-flash",
-        "gemini-4-hydrogen"
+        "gemini-4-hydrogen",
+        "gemini-helium"
       ]
     },
     {
@@ -89,9 +91,6 @@
         "coding-glm-5.3-free",
         "gemma-4-31b-it-free",
         "glm-4.7-flash-free"
-      ],
-      "vision_models": [
-        "gemma-4-31b-it-free"
       ]
     },
     {
